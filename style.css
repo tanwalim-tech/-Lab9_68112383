@@ -1,0 +1,92 @@
+/* การตั้งค่าพื้นฐาน */
+body {
+    font-family: 'Tahoma', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.bg-custom-dark {
+    background-color: #4b3240 !important; /* สีน้ำตาลเข้มตามรูป */
+}
+
+.logo-spu { color: #000; font-weight: bold; background: #fff; padding: 2px 5px; border-radius: 3px; }
+.logo-sit { color: #d63384; font-weight: bold; }
+
+/* Banner */
+.banner {
+    position: relative;
+    height: 400px;
+    background: url('123506270.jpg') center/cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.banner-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+}
+
+/* Cards */
+.movie-card {
+    border: none;
+    background: #e9ecef;
+    border-radius: 5px;
+}
+
+.btn-detail {
+    background-color: #0d6efd;
+    border: none;
+}
+
+/* Contact Form */
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Footer */
+.footer {
+    background-color: #212529;
+    padding: 30px 0;
+}
+
+.social-links a {
+    font-size: 35px;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.facebook-icon { color: #1774ee; }
+.instagram-icon { color: #df3a58; }
+.line-icon { color: #00c300; }
+/* เลือกที่รูปภาพใน Card */
+.movie-card img {
+    transition: transform 0.3s ease; /* กำหนดความเร็วในการขยาย (0.3 วินาที) */
+    cursor: pointer; /* เปลี่ยนเมาส์เป็นรูปมือเมื่อชี้ */
+}
+
+/* เมื่อเอาเมาส์ชี้ (Hover) ให้ขยายขนาด */
+.movie-card img:hover {
+    transform: scale(1.05); /* ขยายขึ้น 5% (ถ้าอยากให้ใหญ่กว่านี้เปลี่ยนเป็น 1.1) */
+}
+
+/* ป้องกันไม่ให้รูปที่ขยายล้นออกมานอกกรอบ Card (ถ้าต้องการ) */
+.movie-card {
+    overflow: hidden; 
+    border: none;
+    background: #e9ecef;
+    border-radius: 5px;
+}
+
+.movie-card img:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1); /* ทำให้รูปสว่างขึ้นเล็กน้อย */
+}

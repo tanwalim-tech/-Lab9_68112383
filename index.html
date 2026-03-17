@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Home - Tanwa Limwong</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <span class="logo-spu">Tanwa</span> <span class="logo-sit">Limwong</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">ภาพยนตร์</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">ล้วงลับเวทีลวง</a></li>
+                            <li><a class="dropdown-item" href="#">เซลล์ขยันพันธุ์เดือด</a></li>
+                            <li><a class="dropdown-item" href="#">Gundam Seed Freedom Special Edition</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#about">เกี่ยวกับเรา</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="contact.html">ติดต่อเรา</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="banner d-flex align-items-center justify-content-center">
+        <div class="banner-content text-center">
+            <h1 class="display-4 fw-bold">สัมผัสโลกของภาพยนตร์สุดมันส์</h1>
+        </div>
+    </header>
+
+    <section class="container my-5">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card movie-card h-100">
+                    <div class="img-container">
+                        <img src="7oh8uq3jwsda1.jpg" class="card-img-top" alt="Movie 1">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="card-title">ล้วงลับเวทีลวง</h6>
+                        <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#movieModal">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card movie-card h-100">
+                    <div class="img-container">
+                        <img src="Impetigore-Poster-TH01.jpg" class="card-img-top" alt="Movie 2">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="card-title">เซลล์ขยันพันธุ์เดือด</h6>
+                        <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#movieModal">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card movie-card h-100">
+                    <div class="img-container">
+                        <img src="4325959.jpg" class="card-img-top" alt="Movie 3">
+                    </div>
+                    <div class="card-body">
+                        <h6 class="card-title">Gundam Seed Freedom...</h6>
+                        <button class="btn btn-primary btn-sm" data-bs-toggle="modal" data-bs-target="#movieModal">ดูรายละเอียด</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="movieModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">รายละเอียดภาพยนตร์</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>ข้อมูลเนื้อเรื่องย่อและนักแสดงจะแสดงที่นี่...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer bg-dark text-white text-center">
+        <div class="container">
+            <p>© 2025 Movie By [Tanwa Limwong 68112383]</p>
+            <div class="social-links">
+                <a href="#" class="fb"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="ig"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="line"><i class="fab fa-line"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
